@@ -20,6 +20,15 @@ section{scroll-margin-top:1rem}
 .btn{display:inline-block;font:600 1.0625rem/1.2 Bricolage,sans-serif;background:var(--encre);color:#fff;border:0;border-radius:99px;padding:1.05rem 1.7rem;text-decoration:none;cursor:pointer}
 .btn:hover{background:var(--tomate)}
 
+/* Abonnement */
+.suivi{background:var(--lilas);color:var(--encre);border-radius:14px;margin-top:3rem;padding:clamp(1.6rem,4vw,3rem);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2rem clamp(2rem,6vw,5rem);align-items:center}
+.suivi p:not(.prix){margin-top:.7rem;max-width:36em}
+.suivi ul{margin:1.1rem 0 0;padding-left:1.15rem;display:grid;gap:.35rem}
+.suivi li::marker{color:var(--tomate)}
+.suivi .prix{font:800 clamp(4rem,8vw,7rem)/.85 var(--titre);letter-spacing:-.03em;color:#d63210;white-space:nowrap}
+.suivi .prix span{display:block;font:600 1.2rem/1.3 Bricolage,sans-serif;letter-spacing:0;color:var(--encre);margin-top:.7rem}
+.tva{margin-top:1.6rem}
+
 /* Accueil : le prix à gauche, les vrais sites à droite */
 .hero{background:var(--lilas);overflow:hidden;position:relative}
 .top{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;padding-block:1.4rem;position:relative;z-index:2}
@@ -98,7 +107,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-be
  .mur div{gap:.8rem}
  .mur div:nth-child(1){margin-top:0}.mur div:nth-child(2){margin-top:-14%}.mur div:nth-child(3){margin-top:-4%}
  .mur img{border-radius:12px}
- .trio,.etapes{grid-template-columns:minmax(0,1fr)}
+ .trio,.etapes,.suivi{grid-template-columns:minmax(0,1fr)}
  .carte>div{grid-template-columns:minmax(0,1fr) auto}.carte dd:not(.prix){grid-column:1/-1;grid-row:2}
  .moi img{max-width:24rem}
 }
